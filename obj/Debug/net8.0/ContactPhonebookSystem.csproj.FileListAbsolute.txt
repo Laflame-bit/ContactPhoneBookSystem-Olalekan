@@ -1,0 +1,14 @@
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\bin\Debug\net8.0\ContactPhonebookSystem.exe
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\bin\Debug\net8.0\ContactPhonebookSystem.deps.json
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\bin\Debug\net8.0\ContactPhonebookSystem.runtimeconfig.json
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\bin\Debug\net8.0\ContactPhonebookSystem.dll
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\bin\Debug\net8.0\ContactPhonebookSystem.pdb
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.AssemblyInfoInputs.cache
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.AssemblyInfo.cs
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.csproj.CoreCompileInputs.cache
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.dll
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\refint\ContactPhonebookSystem.dll
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.pdb
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ContactPhonebookSystem.genruntimeconfig.cache
+C:\Users\Olalekan\RiderProjects\ContactPhonebookSystem\obj\Debug\net8.0\ref\ContactPhonebookSystem.dll
